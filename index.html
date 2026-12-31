@@ -118,7 +118,7 @@
 
         <div id="tabContainer" class="flex overflow-x-auto hide-scrollbar space-x-1.5 px-1.5 scroll-smooth w-full">
           <button onclick="switchDay(1)" id="tab-1" class="day-tab px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap bg-blue-600 text-white shadow-xs transition shrink-0">Day 1 (1/1 五) Alpen➔中崎町➔道頓堀</button>
-          <button onclick="switchDay(2)" id="tab-2" class="day-tab px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-600 transition shrink-0">Day 2 (1/2 六) 琵琶湖➔梅田</button>
+          <button onclick="switchDay(2)" id="tab-2" class="day-tab px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-600 transition shrink-0">Day 2 (1/2 六) 勝尾寺➔梅田</button>
           <button onclick="switchDay(3)" id="tab-3" class="day-tab px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-600 transition shrink-0">Day 3 (1/3 日) 大阪城➔阿倍野</button>
           <button onclick="switchDay(4)" id="tab-4" class="day-tab px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-600 transition shrink-0">Day 4 (1/4 一) 二條城➔京都</button>
           <button onclick="switchDay(5)" id="tab-5" class="day-tab px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-600 transition shrink-0">Day 5 (1/5 二) 環球影城</button>
@@ -143,7 +143,7 @@
           <div class="hero-img-overlay">
             <span class="text-[10px] font-bold text-amber-300 tracking-wider uppercase">DAY 1 (1/1 五 · 元旦) · 抵達梅田 ➔ Alpen ➔ 中崎町 ➔ 道頓堀夜遊</span>
             <h2 class="text-base font-bold text-white drop-shadow-sm">高雄到大阪 ➔ Alpen & 中崎町 ➔ 道頓堀美食</h2>
-            <p class="text-[11px] text-slate-200 mt-0.5">採買隔天雪地裝備 · 文青古著街散步 · 樂享券搭道頓堀觀光船</p>
+            <p class="text-[11px] text-slate-200 mt-0.5">採買冬季禦寒用品 · 文青古著街散步 · 樂享券搭道頓堀觀光船</p>
           </div>
         </div>
 
@@ -192,10 +192,10 @@
             </a>
           </div>
           <h3 onclick="showModal('alpen_gear')" class="text-base font-bold text-slate-800 hover:text-amber-600 cursor-pointer flex items-center group transition">
-            Alpen（或梅田運動用品店）採買雪地用品
+            Alpen（或梅田運動用品店）採買禦寒用品
             <span class="text-xs text-amber-500 ml-1.5 font-normal">ℹ️</span>
           </h3>
-          <p class="text-xs text-slate-600 mt-1">提前採買隔天 Day 2 琵琶湖賞雪必備的防水手套、毛帽、發熱衣、厚襪與暖暖包。Alpen 元旦 10:00–20:00 營業；如遇臨時調整，可改至唐吉訶德或連鎖藥妝店。</p>
+          <p class="text-xs text-slate-600 mt-1">視需求採買冬季戶外參拜及旅遊所需的手套、毛帽、發熱衣、厚襪與暖暖包；取消賞雪後無須特別購買雪靴。Alpen 元旦 10:00–20:00 營業；如遇臨時調整，可改至唐吉訶德或連鎖藥妝店。</p>
         </div>
 
         <div class="bg-white rounded-xl shadow-sm border border-sky-100 p-4">
@@ -246,63 +246,76 @@
         </div>
       </div>
 
-      <!-- ==================== Day 2 (1/2 六 · 梅田每日新聞大樓 08:30 發車琵琶湖觀光賞雪 ➔ 梅田商圈晚餐) ==================== -->
+      <!-- ==================== Day 2 (1/2 六 · 勝尾寺初詣 ➔ 梅田自由活動 ➔ 梅田晚餐) ==================== -->
       <div id="day-2" class="day-content space-y-3 fade-content hidden">
         <div class="hero-img-card">
-          <img src="https://davidk28.github.io/osaka-trip/biwako.png?v=2027" alt="琵琶湖山谷滑雪場">
+          <svg viewBox="0 0 450 195" preserveAspectRatio="xMidYMid slice" role="img" aria-label="勝尾寺達摩祈福插畫" style="width:100%;height:100%;display:block">
+            <defs><linearGradient id="katsuoSky" x2="0" y2="1"><stop stop-color="#fef3c7"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient></defs>
+            <path fill="url(#katsuoSky)" d="M0 0h450v195H0z"/>
+            <circle cx="375" cy="40" r="27" fill="#facc15" opacity=".9"/>
+            <path fill="#719282" d="M0 88 76 20 134 93 222 16 315 89 384 42 450 89v106H0Z"/>
+            <path fill="#345b53" d="M0 115 79 59 168 126 263 57 350 112 435 70 450 93v102H0Z"/>
+            <path fill="#b91c1c" d="M28 91h111v12H28zM39 105h89v9H39zM48 114h9v50h-9zm62 0h9v50h-9z"/>
+            <g transform="translate(283 36)"><ellipse cx="51" cy="89" rx="49" ry="8" fill="#293b37" opacity=".5"/><path d="M51 0C20 0 1 38 1 66q0 31 50 31t50-31C101 38 82 0 51 0Z" fill="#dc2626"/><ellipse cx="51" cy="34" rx="32" ry="23" fill="#fff7df"/><path d="M25 24q10-8 19-1m14 0q10-7 19 1M27 46l12 4m36-4-12 4" stroke="#292524" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="38" cy="33" r="5" fill="#292524"/><circle cx="65" cy="33" r="5" fill="#292524"/><path d="M46 46h10" stroke="#b91c1c" stroke-width="2"/><text x="51" y="80" text-anchor="middle" fill="#fde68a" font-size="24" font-weight="bold">勝</text></g>
+            <g transform="translate(360 72) scale(.58)"><path d="M51 0C20 0 1 38 1 66q0 31 50 31t50-31C101 38 82 0 51 0Z" fill="#ef4444"/><ellipse cx="51" cy="34" rx="32" ry="23" fill="#fff7df"/><circle cx="38" cy="33" r="5" fill="#292524"/><circle cx="65" cy="33" r="5" fill="#292524"/><text x="51" y="80" text-anchor="middle" fill="#fde68a" font-size="24" font-weight="bold">福</text></g>
+          </svg>
           <div class="hero-img-overlay">
-            <span class="text-[10px] font-bold text-sky-300 tracking-wider uppercase">DAY 2 (1/2 六 · 梅田專車直達雪場) · 雪國觀光 ➔ 梅田美食夜</span>
-            <h2 class="text-base font-bold text-white drop-shadow-sm">滋賀琵琶湖觀景纜車賞雪 ➔ 梅田商圈美食晚餐</h2>
-            <p class="text-[11px] text-slate-200 mt-0.5">每日新聞大樓步行約12分即達 · 08:30發車 / 17:40返梅田 · 步行吃美食免再搭地鐵</p>
+            <span class="text-[10px] font-bold text-amber-300 tracking-wider uppercase">DAY 2 (1/2 六 · 新年初詣) · 勝尾寺 ➔ 梅田美食夜</span>
+            <h2 class="text-base font-bold text-white drop-shadow-sm">勝尾寺達摩祈福 ➔ 梅田商圈美食晚餐</h2>
+            <p class="text-[11px] text-slate-200 mt-0.5">阪急電車＋新年免費接駁 · 初詣免入山費 · 下午彈性活動</p>
           </div>
         </div>
 
-        <div class="bg-sky-50 border border-sky-200 p-2.5 rounded-xl text-[11px] text-sky-900">
-          <strong>❄️ 集合時間與步行距離：</strong> 從 Elsereine 飯店走到<strong>「梅田每日新聞大樓」</strong>約 850 公尺（步行約 <strong>12 分鐘</strong>），建議 <strong>08:00 從飯店出發</strong>，08:20 前報到（08:30 發車，17:40 返回）。
-        </div>
-
         <div class="bg-amber-50 border border-amber-200 p-2.5 rounded-xl text-[11px] text-amber-900">
-          <strong>❄️ 賞雪營運提醒：</strong> 12/26 官網公告預計 12/28 開始部分滑雪道營業；Snow Land 玩雪區仍視積雪決定開放，與纜車及觀光吊椅營運分開。此為出發前資訊，並非 1/2 開放保證。請於出發前查看<a href="https://www.biwako-valley.com/winter/" target="_blank" rel="noopener noreferrer" class="font-bold underline">琵琶湖官方即時營運資訊 ↗</a>，如有異動，先依已預訂方案與旅行社通知確認。
+          <strong>12/31 行程確認：</strong> 因強風、大雪及纜車停運風險，原琵琶湖賞雪方案已取消。改為勝尾寺半日；下午回梅田或視情況泡溫泉，晚間不變。箕面山區仍須注意路面結冰、接駁異動及初詣排隊；若道路不安全，改梅田室內活動。
         </div>
 
         <div class="bg-gradient-to-r from-sky-50 to-blue-50 border border-sky-100 p-3 rounded-xl text-xs">
-          <div class="font-bold text-sky-900 mb-2 flex items-center">🗺️ 今日移動路線（筆直大馬路直達集合點 · 晚餐步行圈）</div>
+          <div class="font-bold text-sky-900 mb-2 flex items-center">🗺️ 今日移動路線（時間為建議，均為日本當地時間）</div>
           <div class="flex flex-wrap items-center gap-1.5 text-slate-700">
-            <span class="bg-white border border-slate-200 px-2 py-1 rounded shadow-xs font-medium">08:00 飯店出發(步行12分)</span>
-            <span>➔</span>
-            <span class="bg-amber-100 text-amber-800 px-2 py-1 rounded font-medium">08:20 梅田每日新聞大樓 (08:30發車)</span>
-            <span>➔</span>
-            <span class="bg-sky-100 text-sky-800 px-2 py-1 rounded font-medium">專車直達琵琶湖</span>
-            <span>➔</span>
-            <span class="bg-white border border-slate-200 px-2 py-1 rounded shadow-xs font-medium">17:40 返梅田放裝備</span>
-            <span>➔</span>
-            <span class="bg-indigo-100 text-indigo-800 px-2 py-1 rounded font-medium">梅田美食街 / HEP FIVE</span>
+            <span class="bg-white border border-slate-200 px-2 py-1 rounded shadow-xs font-medium">08:00 飯店出發</span><span>➔</span>
+            <span class="bg-sky-100 text-sky-800 px-2 py-1 rounded font-medium">阪急大阪梅田站</span><span>➔</span>
+            <span class="bg-white border border-slate-200 px-2 py-1 rounded shadow-xs font-medium">石橋阪大前轉乘</span><span>➔</span>
+            <span class="bg-amber-100 text-amber-800 px-2 py-1 rounded font-medium">阪急箕面站 09:00 起免費接駁</span><span>➔</span>
+            <span class="bg-rose-100 text-rose-800 px-2 py-1 rounded font-medium">勝尾寺初詣</span><span>➔</span>
+            <span class="bg-white border border-slate-200 px-2 py-1 rounded shadow-xs font-medium">中午起返回梅田</span><span>➔</span>
+            <span class="bg-indigo-100 text-indigo-800 px-2 py-1 rounded font-medium">18:15 梅田晚餐 / HEP FIVE</span>
           </div>
         </div>
 
         <div class="bg-white rounded-xl shadow-sm border border-slate-100 p-4">
           <div class="flex justify-between items-start mb-2">
-            <span class="text-xs font-semibold text-sky-600 font-mono">⏱️ 08:20 集合 · 08:30 發車 / 17:40 返回</span>
-            <a href="https://maps.google.com/?q=Mainichi+Shimbun+Building+Osaka" target="_blank" class="text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1 rounded-md transition flex items-center">
-              📍 步行導航
-            </a>
+            <span class="text-xs font-semibold text-sky-600 font-mono">⏱️ 08:00–09:00 電車轉乘</span>
+            <a href="https://maps.google.com/?q=Hankyu+Osaka+Umeda+Station" target="_blank" rel="noopener noreferrer" class="text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1 rounded-md transition flex items-center">📍 車站導航</a>
           </div>
-          <h3 class="text-base font-bold text-slate-800">集合地點：梅田每日新聞大樓 (Mainichi Shimbun Bldg.)</h3>
-          <p class="text-xs text-slate-600 mt-1">從飯店走四橋筋往北至國道 2 號左轉一路向西直走約 12 分鐘即達（3-chōme-4-5 Umeda），於大樓前尋找手持「TOURSTORY」旗幟的導遊報到（08:30 準時發車）。</p>
+          <h3 class="text-base font-bold text-slate-800">阪急大阪梅田 ➔ 石橋阪大前 ➔ 箕面</h3>
+          <p class="text-xs text-slate-600 mt-1">飯店步行至阪急大阪梅田站約15分鐘。搭阪急寶塚線（往寶塚方向），在石橋阪大前轉箕面線至終點箕面站；電車全程約25–35分鐘，單程每人 ¥280，來回 ¥560。可用 ICOCA。注意不是箕面萱野站。</p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-sm border border-rose-100 p-4">
+          <div class="flex justify-between items-start mb-1">
+            <span class="text-xs font-semibold text-rose-600">⏱️ 09:00 起接駁 · 上午參拜</span>
+            <a href="https://maps.google.com/?q=Katsuoji+Temple+Minoh" target="_blank" rel="noopener noreferrer" class="text-xs bg-rose-100 hover:bg-rose-200 text-rose-800 px-2.5 py-1 rounded-md transition flex items-center font-medium">📍 勝尾寺導航</a>
+          </div>
+          <h3 onclick="showModal('katsuoji')" class="text-base font-bold text-slate-800 hover:text-rose-600 cursor-pointer flex items-center group transition">勝尾寺（勝運達摩・新年初詣）<span class="text-xs text-rose-500 ml-1.5 font-normal">ℹ️</span></h3>
+          <p class="text-xs text-slate-600 mt-1">阪急箕面站搭新年專用免費接駁車（09:00–17:30，約30分鐘一班，免預約）；抵達勝尾寺後依現場指標步行入山。1/2 免入山費。參拜、拍攝達摩與山門，預留排隊及回程接駁候車時間。抵達先確認回程車班及停靠位置，勿等到末班。</p>
+          <p class="text-[11px] text-slate-500 mt-1">接駁車特殊班次以當日公告為準；備用有箕面萱野站 8 號月台起訖的付費直達巴士（¥800/人單程，僅無現金支付）。</p>
+          <div class="mt-2 flex flex-wrap gap-x-3 gap-y-1">
+            <a href="https://katsuo-ji-temple.or.jp/pray/event/winter.php" target="_blank" rel="noopener noreferrer" class="text-[11px] text-blue-600 font-bold underline">寺方新年公告 ↗</a>
+            <a href="https://minohkankou.net/information/20261224/" target="_blank" rel="noopener noreferrer" class="text-[11px] text-blue-600 font-bold underline">箕面市交通公告 ↗</a>
+          </div>
+        </div>
+
+        <div class="bg-emerald-50 border border-emerald-200 p-3 rounded-xl text-[11px] text-emerald-900 space-y-1">
+          <strong>💰 Day 2 費用（4 人）</strong>
+          <div>阪急電車來回 ¥560 × 4 = <strong>¥2,240（約 NT$ 470）</strong>；免費接駁與入山費均為 ¥0。御守、達摩、餐飲、溫泉依實際自費。</div>
+          <div>原 Klook 琵琶湖 NT$ 11,256 已取消；按全額退費估算，改行程後約節省 NT$ 10,786（4人）。實際退款以原訂單為準；換算暫採 ¥1 ≈ NT$0.21。</div>
         </div>
 
         <div class="bg-white rounded-xl shadow-sm border border-slate-100 p-4">
-          <div class="flex justify-between items-start mb-1">
-            <span class="text-xs font-semibold text-blue-600">⏱️ 10:00 - 16:00 (預訂已確認)</span>
-            <a href="https://www.klook.com/zh-TW/activity/176460-biwako-valley-ski-snow-play-day-tour-from-osaka/" target="_blank" class="text-xs bg-sky-100 hover:bg-sky-200 text-sky-800 px-2.5 py-1 rounded-md transition flex items-center font-medium">
-              🛒 Klook 方案 D (NT$ 11,256) ↗
-            </a>
-          </div>
-          <h3 onclick="showModal('biwako_valley')" class="text-base font-bold text-slate-800 hover:text-blue-600 cursor-pointer flex items-center group transition">
-            琵琶湖山谷滑雪場（方案 D：空中纜車 + 觀光吊椅）
-            <span class="text-xs text-blue-500 ml-1.5 font-normal">ℹ️</span>
-          </h3>
-          <p class="text-xs text-slate-600 mt-1">搭全景空中纜車與觀光滑雪吊椅直上 1,100m 琵琶湖露台與 360 度咖啡廳飽覽絕美湖景與雪景（玩雪區開放時可踩雪拍照；不含專業雙板滑雪道及雪具，營運以當日公告為準）；約 17:40 返抵每日新聞大樓下車。</p>
+          <span class="text-xs font-semibold text-sky-600">⏱️ 中午起返程 · 下午自由安排</span>
+          <h3 class="text-base font-bold text-slate-800 mt-1">返回梅田午餐、購物或泡溫泉</h3>
+          <p class="text-xs text-slate-600 mt-1">原路搭免費接駁回阪急箕面站，轉石橋阪大前返大阪梅田。以當天排隊時間決定下午購物、休息或泡湯；溫泉未指定，另確認營業及費用，18:15 回到梅田晚餐。</p>
         </div>
 
         <div class="bg-white rounded-xl shadow-sm border border-indigo-100 p-4">
@@ -316,7 +329,7 @@
             梅田商圈晚餐 & HEP FIVE 摩天輪夜景
             <span class="text-xs text-indigo-500 ml-1.5 font-normal">ℹ️</span>
           </h3>
-          <p class="text-xs text-slate-600 mt-1">17:40 下車後回飯店放下隨身保暖物品，免再搭地鐵奔波！步行 5～8 分鐘可達北新地居酒屋或 LINKS UMEDA 8F 美食街大啖美食，體力充足可順路憑<strong>樂享周遊券免費搭乘 HEP FIVE 紅色摩天輪</strong>（或去梅田藍天大廈空中庭園）。（<span class="text-indigo-600 font-medium cursor-pointer" onclick="showModal('umeda_dinner')">點標題查看餐廳推薦</span>）</p>
+          <p class="text-xs text-slate-600 mt-1">下午回梅田或泡溫泉後，可回飯店稍作休息；18:15 晚餐原安排不變。步行 5～8 分鐘可達北新地居酒屋或 LINKS UMEDA 8F 美食街大啖美食，體力充足可順路憑<strong>樂享周遊券免費搭乘 HEP FIVE 紅色摩天輪</strong>（或去梅田藍天大廈空中庭園）。（<span class="text-indigo-600 font-medium cursor-pointer" onclick="showModal('umeda_dinner')">點標題查看餐廳推薦</span>）</p>
         </div>
       </div>
 
@@ -686,10 +699,10 @@
     <div class="max-w-md mx-auto flex justify-between items-center text-xs">
       <div>
         <div class="text-[10px] text-slate-400">
-          固定機酒樂園滑雪選位 <span class="font-semibold text-slate-600">NT$ 29,096</span> + 餐飲零用 <span class="font-semibold text-slate-600">NT$ 9,000</span>
+          固定機酒樂園選位 <span class="font-semibold text-slate-600">NT$ 26,282</span><br>餐飲零用 NT$ 9,000 ＋ 勝尾寺交通約 NT$ 118
         </div>
         <div class="text-sm font-bold text-emerald-600">
-          約 NT$ 38,096 <span class="text-xs font-normal text-slate-500">/ 人</span>
+          約 NT$ 35,400 <span class="text-xs font-normal text-slate-500">/ 人 · 琵琶湖按全額退費估算</span>
         </div>
       </div>
       <div>
@@ -815,8 +828,8 @@
       alpen_gear: {
         title: "Alpen / 梅田周邊運動用品店採買",
         tag: "Day 1 禦寒裝備補強",
-        desc: "前往 Alpen 或梅田周邊運動用品店採買隔天琵琶湖賞雪所需的防滑防水手套、毛帽、發熱衣與暖暖包。Alpen OSAKA 官方已公告 1/1 元旦 10:00–20:00 營業，原時段可照常採買；其他商場可能調整營業時間。",
-        highlights: "• 建議必買：防水防風手套、保暖毛帽、發熱衣、厚襪與貼式暖暖包<br>• 備案地點：梅田唐吉訶德（Don Quijote）與連鎖藥妝店",
+        desc: "前往 Alpen 或梅田周邊運動用品店採買冬季戶外禦寒用品；不必為已取消的賞雪行程另購雪靴。Alpen OSAKA 官方已公告 1/1 元旦 10:00–20:00 營業，原時段可照常採買；其他商場可能調整營業時間。",
+        highlights: "• 視需求補充：防風手套、保暖毛帽、發熱衣、厚襪與貼式暖暖包<br>• 備案地點：梅田唐吉訶德（Don Quijote）與連鎖藥妝店",
         extra: `<a href="https://store.alpen-group.jp/Form/RealShop/ShopDetail.aspx?rsid=5600" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-bold underline">🔗 Alpen OSAKA 官方營業資訊 ↗</a>`
       },
       nakazakicho: {
@@ -886,18 +899,18 @@
           </div>
         `
       },
-      biwako_valley: {
-        title: "滋賀 琵琶湖山谷滑雪場（梅田每日新聞大樓出發）",
-        tag: "雪國觀光 · 預訂已確認",
-        desc: "座落於標高 1,174 公尺的高山，搭乘秒速 12 公尺的日本最快全景纜車直升山頂。專車由「梅田每日新聞大樓」（飯店步行約 12 分鐘）直達雪場，省去轉車煩惱，17:40 返回下車。",
-        highlights: "• The Biwako Terrace 1,100m 琵琶湖露台與 360 度咖啡廳賞雪<br>• 方案 D 內含往返空中纜車及觀光滑雪吊椅（不含雪橇、雙板滑雪坡道及手套護目鏡等配件，請自備防滑防水鞋與保暖手套）<br>• 08:20 前於梅田每日新聞大樓集合（08:30 發車 / 17:40 返回）<br>• 纜車、觀光吊椅、Snow Land 與 Café 360 各自依當日公告營運；玩雪區未開放不代表纜車停駛。",
-        extra: `<a href="https://www.biwako-valley.com/winter/" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-bold underline">🔗 琵琶湖官方即時營運資訊 ↗</a>`
+      katsuoji: {
+        title: "大阪箕面 · 勝尾寺（新年初詣與勝運達摩）",
+        tag: "1/2 正月參拜 · 入山免費",
+        desc: "勝尾寺以祈求勝運的達摩聞名，新年初詣期間免入山費。由阪急大阪梅田搭寶塚線至石橋阪大前轉箕面線，再從阪急箕面站搭新年免費接駁。",
+        highlights: "• 1/2 阪急箕面站免費接駁 09:00–17:30，每30分鐘一班，免預約<br>• 電車來回 ¥560/人，4人 ¥2,240；入山及免費接駁 ¥0<br>• 從勝尾寺接駁下車處按當天指示前往山門，回程時間及乘車處到場確認<br>• 新年人潮多，留意山路與天候；如接駁中斷，改為梅田室內活動",
+        extra: `<a href="https://katsuo-ji-temple.or.jp/pray/event/winter.php" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-bold underline">🔗 勝尾寺新年官方公告 ↗</a><br><a href="https://minohkankou.net/seasonalinfo/2756/" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-bold underline">🔗 箕面市觀光協會初詣資訊 ↗</a>`
       },
       umeda_dinner: {
         title: "梅田商圈 · LINKS UMEDA 美食 & HEP FIVE 摩天輪",
         tag: "就在飯店周邊 · 樂享券第 3 項備選",
-        desc: "玩雪回來放下隨身物品後，不用再搭電車奔波！步行 5～8 分鐘即可抵達北新地居酒屋或 LINKS UMEDA 8F 美食街大啖美食，體力充足可順路憑樂享周遊券免費搭乘 HEP FIVE 摩天輪（或前往梅田藍天大廈空中庭園）。",
-        highlights: "• 步行 5～8 分鐘直達梅田各大美食樓層，玩雪後最省力<br>• LINKS UMEDA 8F 美食街（燒肉、壽司、拉麵、大阪燒）營業至 23:00<br>• 可在此兌換樂享周遊券第 3 項：HEP FIVE 摩天輪或梅田藍天大廈空中庭園",
+        desc: "勝尾寺回到梅田休息後，不用再搭電車奔波！步行 5～8 分鐘即可抵達北新地居酒屋或 LINKS UMEDA 8F 美食街大啖美食，體力充足可順路憑樂享周遊券免費搭乘 HEP FIVE 摩天輪（或前往梅田藍天大廈空中庭園）。",
+        highlights: "• 步行 5～8 分鐘直達梅田各大美食樓層，參拜後輕鬆用餐<br>• LINKS UMEDA 8F 美食街（燒肉、壽司、拉麵、大阪燒）營業至 23:00<br>• 可在此兌換樂享周遊券第 3 項：HEP FIVE 摩天輪或梅田藍天大廈空中庭園",
         extra: `
           <div class="bg-indigo-50 p-2.5 rounded-xl border border-indigo-200 space-y-1 text-slate-700">
             <div class="font-bold text-indigo-900 flex items-center">🍲 梅田精選晚餐推薦：</div>
